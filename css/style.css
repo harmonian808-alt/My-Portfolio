@@ -2,8 +2,61 @@
    Portfolio stylesheet — Bethlehem Hailu
    ========================================== */
 
+/* Palette
+   Primary  #b4472b   (rust, same as the logo)
+   Dark     #2b2d42   (text, deep navy)
+   Accent   hsl(197, 71%, 52%)   (sky blue)
+   Light    #fbf7f4   (page background)
+*/
+
 /* ---------- Base ---------- */
+html {
+  font-size: 16px;                /* 1rem = 16px everywhere */
+}
+
 body {
-  background-color: #f4f6f9; /* very light grey-blue */
-  font-family: Arial, sans-serif;
+  background-color: #fbf7f4;
+  color: #2b2d42;                 /* hex */
+  font-family: 'Nunito', Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1 {
+  color: #b4472b;                 /* hex */
+  font-size: 2.5rem;              /* 40px */
+  text-align: center;
+  font-weight: 700;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+  color: rgb(180, 71, 43);        /* the same rust in RGB */
+  font-size: 1.8rem;              /* about 29px */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+h3 {
+  color: hsl(12, 61%, 44%);       /* the same rust in HSL */
+  font-size: 1.2rem;              /* about 19px */
+}
+
+mark {
+  background-color: rgba(46, 170, 220, 0.35);   /* see-through sky blue */
+}
+
+a {
+  color: #b4472b;
+  text-decoration: none;
+}
+
+blockquote {
+  font-size: 1.2em;
+  font-style: italic;
+}
+
+code, pre {
+  font-family: 'Courier New', monospace;
 }
