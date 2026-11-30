@@ -17,8 +17,8 @@
  <h1>Bethlehem Hailu</h1>
  <img src="images/profile.jpg" alt="Portrait of Bethlehem Hailu"
  title="Bethlehem Hailu" width="200" height="200">
- <p>Software Engineering student and aspiring web developer.</p>
-   <button type="button"
+ <p class="tagline">Software Engineering student and aspiring web developer.</p>
+   <button type="button" class="btn"
    onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
 
   <dialog id="hireDialog">
@@ -26,8 +26,8 @@
    <p>I am available for internships and freelance web projects from
    December 2026.</p>
    <p><a href="#contact">Send me a message</a>
-   or <a href="files/cv.pdf" download>download my<abbr title="Curriculum Vitae">CV</abbr></a>.</p>
-   <button type="button"
+   or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
+   <button type="button" 
     onclick="document.getElementById('hireDialog').close()">Close</button>
   </dialog>
  <nav>
@@ -138,7 +138,7 @@ JavaScript.</p>
 
 <section id="projects">
  <h2>Projects</h2>
- <article id="calculator">
+ <article class="card" id="calculator">
  <h3>Simple Calculator</h3>
 <img src="images/project-calculator.png" alt="Screenshot of the calculator showing 12 
 + 30 = 42"
@@ -146,19 +146,19 @@ JavaScript.</p>
  <p>A calculator that adds, subtracts, multiplies and divides.</p>
  </article>
 
- <article id="library">
+ <article class="card" id="library">
  <h3>Library Management System</h3>
  <img src="images/project-library.png" alt="Screenshot of the library system"
  width="400" height="250">
  <p>A console program for borrowing and returning books.</p>
  </article>
 
- <article id="budgettracker">
+ <article class="card" id="budgettracker">
  <h3>Budget Tracker</h3>
  <p>A tracker that makes calculating money that is spent and gained easier!</p>
  </article>
 
- <article>
+ <article class="card">
  <h3>My First Program</h3>
 <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>.
  Later I wrote this loop:</p>
@@ -357,8 +357,8 @@ href="mailto:bethlehemhailu86@gmail.com" alt="Email">
         <input type="checkbox" id="copy" name="copy" value="yes">
         <label for="copy">Send me a copy of this message</label>
     </fieldset>
-    <button type="submit">Send Message</button>
-    <button type="reset">Clear</button>
+    <button type="submit" class="btn">Send Message</button>
+    <button type="reset" class="btn btn-secondary">Clear</button>
 </form>
 </section>
  </main>
