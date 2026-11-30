@@ -31,11 +31,11 @@
     onclick="document.getElementById('hireDialog').close()">Close</button>
   </dialog>
  <nav>
- <a href="#about">About</a> |
- <a href="#skills">Skills</a> |
- <a href="#projects">Projects</a> |
- <a href="#education">Education</a> |
- <a href="#contact">Contact</a> |
+ <a href="#about">About</a> 
+ <a href="#skills">Skills</a> 
+ <a href="#projects">Projects</a> 
+ <a href="#education">Education</a> 
+ <a href="#contact">Contact</a> 
  <a href="projects.html">All Projects</a>
 </nav>
  </header>
@@ -77,14 +77,14 @@ JavaScript.</p>
 <h2>Skills</h2> 
 <ul>
  <li>Programming Languages
- <ul type="square">
+ <ul>
  <li>Python</li>
  <li>C++</li>
  <li>Java</li>
  </ul>
  </li>
  <li>Web Development
- <ul type="circle">
+ <ul>
  <li><abbr title="HyperText Markup Language">HTML</abbr></li>
  <li>CSS (learning)</li>
  <li>JavaScript (next)</li>
@@ -117,7 +117,7 @@ JavaScript.</p>
    <h3>Skills Chart</h3>
    <canvas id="skillsChart" width="300" height="150">Bar chart of my skill levels</canvas>
  <h3>My Learning Roadmap</h3>
-<ol type="1">
+<ol>
  <li>HTML structure and content</li>
  <li>CSS layout and design</li>
  <li>JavaScript and the DOM</li>
@@ -203,7 +203,7 @@ int main ()  {
     <progress id="degree" value="60" max="100">60%</progress>
     60%
    </p>
- <table border="1" cellpadding="8" cellspacing="0">
+ <table>
  <caption>Academic Record — BSc in Software Engineering</caption>
  <thead>
  <tr>
@@ -371,7 +371,7 @@ href="mailto:bethlehemhailu86@gmail.com" alt="Email">
   const ctx = canvas.getContext('2d');
 
   // 1. Blue square background: x, y, width, height
-  ctx.fillStyle = "#1f5fa8";
+  ctx.fillStyle = "#b4472b";
   ctx.fillRect(0, 0, 120, 120);
 
   // 2. White circle: centre x, centre y, radius, start angle, end angle
@@ -381,7 +381,7 @@ href="mailto:bethlehemhailu86@gmail.com" alt="Email">
   ctx.fill();
 
   // 3. Initials in the middle
-  ctx.fillStyle = "#1f5fa8";
+  ctx.fillStyle = "#b4472b";
   ctx.font = "bold 36px Arial";
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
@@ -391,7 +391,7 @@ href="mailto:bethlehemhailu86@gmail.com" alt="Email">
   const chart = document.getElementById('skillsChart');
   const chartCtx = chart.getContext('2d');
 
-  chartCtx.fillStyle = "#1f5fa8";
+  chartCtx.fillStyle = "#b4472b";
   chartCtx.fillRect(20, 46, 50, 84);    
   chartCtx.fillRect(90, 82, 50, 48);   
   chartCtx.fillRect(160, 94, 50, 36);  
