@@ -189,7 +189,6 @@ nav a {
   font-size: 0.9rem;
 }
 
-/* child: only paragraphs directly inside a card */
 .card > p {
   color: var(--muted);
 }
@@ -198,7 +197,6 @@ nav a {
   background-color: #fdf1ea;      
 }
 
-/* adjacent sibling: the first paragraph after each section heading */
 h2 + p {
   font-size: 1.1rem;
 }
@@ -399,12 +397,12 @@ dialog::backdrop {
 .screenshot {
   float: left;
   width: 45%;
-  margin: 0 1.5rem 1rem 0;   /* space on the right and below, where the text is */
+  margin: 0 1.5rem 1rem 0;   
 }
 
 .card h3,
 .card details {
-  clear: both;                    /* start below the floated image */
+  clear: both;                    
 }
 
 pre {
@@ -419,7 +417,7 @@ pre {
 body > nav {
   position: sticky;
   top: 0;
-  background-color: #2b2d42;     /* your navy */
+  background-color: #2b2d42;     
   text-align: center;
   padding: 0.5rem;
   z-index: 100;
@@ -429,7 +427,7 @@ a.back-to-top {
   position: fixed;
   bottom: 1.5rem;
   right: 1.5rem;
-  background-color: var(--accent);   /* your sky-blue accent */
+  background-color: var(--accent);   
   color: #2b2d42;
   padding: 0.5rem 1rem;
   font-weight: 600;
@@ -440,7 +438,7 @@ a.back-to-top {
   position: absolute;
   top: 0.75rem;
   right: 0.75rem;
-  background-color: var(--primary);      /* your rust */
+  background-color: var(--primary);      
   color: white;
   font-size: 0.75rem;
   padding: 0.2rem 0.6rem;
@@ -449,7 +447,7 @@ a.back-to-top {
 
 .thanks-page {
   position: relative;
-  min-height: 60vh;              /* 60% of the window height */
+  min-height: 60vh;              
 }
 
 .thanks-box {
@@ -478,7 +476,7 @@ header#top {
 
 #logo,
 header img {
-  margin: 0;                      /* flexbox handles the centring now */
+  margin: 0;                      
 }
 
 .hero-text,
@@ -493,14 +491,14 @@ header img {
 
 body > nav {
   display: flex;
-  flex-flow: row wrap;            /* direction + wrap in one line */
+  flex-flow: row wrap;            
   justify-content: center;
 }
 
 footer {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between; /* first item left, last item right */
+  justify-content: space-between; 
   align-items: center;
 }
 
@@ -554,17 +552,17 @@ dl {
 }
 
 dd {
-  margin-left: 0;                 /* remove the browser's default indent */
+  margin-left: 0;                 
 }
 
 /* ---------- Lab 26: Responsive design ---------- */
 img {
-  max-width: 100%;                /* never wider than its container */
+  max-width: 100%;                
   height: auto;
 }
 
 fieldset {
-  min-width: 0;                   /* fieldsets refuse to shrink by default */
+  min-width: 0;                   
 }
 
 select,
@@ -573,7 +571,7 @@ textarea {
 }
 
 .table-wrap {
-  overflow-x: auto;               /* the table scrolls inside its own box */
+  overflow-x: auto;               
 }
 
 @media (max-width: 900px) {
@@ -586,7 +584,6 @@ textarea {
   header#top {
     flex-direction: column;
   }
-}
 
   .hero-text,
   .hero-text h1,
@@ -622,16 +619,17 @@ textarea {
   footer {
     flex-direction: column;
   }
+}
 @media (prefers-color-scheme: dark) {
   :root {
-    --primary: #d9664a;                  /* lighter rust reads better on dark */
+    --primary: #d9664a;                  
     --text: #ece7e3;
     --muted: #b8b3bd;
     --bg: #17141a;
     --surface: #24212e;
     --border: #3a3545;
     --overlay: rgba(23, 20, 26, 0.9);
-    --glow: #1f3a47;                     /* dark sky-blue glow */
+    --glow: #1f3a47;                     
   }
 
   mark {
@@ -659,6 +657,68 @@ textarea {
 
   nav a {
     display: inline-flex;
-    align-items: center;          /* keep the link text in the middle of the taller box */
+    align-items: center;          
+  }
+}
+
+/* ---------- Lab 27: Transitions and animations ---------- */
+.btn,
+nav a {
+  transition: background-color 0.3s ease;
+}
+
+.card img {
+  transition: opacity 0.3s ease;
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+@media (hover: hover) {
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);   
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-text {
+  animation: fadeUp 0.8s ease-out 0.2s both;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+#logo {
+  animation: spin 1s ease-out;
+}
+
+@keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+.badge {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
   }
 }
