@@ -142,6 +142,7 @@ header img {
   border: 1px solid #e3d3ca;
   border-left: 4px solid hsl(197, 71%, 52%);
   overflow: auto;
+  position: relative;
 }
 
 .card img,
@@ -332,15 +333,16 @@ header .tagline {
   color: rgba(255, 255, 255, 0.85);   
 }
 
-header nav a:link,
-header nav a:visited {
+nav a:link,
+nav a:visited {
   color: white;                   
   border-color: rgba(255, 255, 255, 0.6);
 }
 
-header nav a:hover {
+nav a:hover {
   background-color: rgba(255, 255, 255, 0.15);
-}
+ position: relative;
+  top: -3px; }
 
 header .btn {
   background-color: hsl(197, 71%, 52%);
@@ -401,4 +403,54 @@ pre {
 audio {
   float: right;
   margin: 0 0 1rem 1.5rem;     /* space on the left and below */
+}
+
+/* ---------- Lab 22: Position, z-index, centring ---------- */
+body > nav {
+  position: sticky;
+  top: 0;
+  background-color: #2b2d42;     /* your navy */
+  text-align: center;
+  padding: 0.5rem;
+  z-index: 100;
+}
+
+a.back-to-top {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  background-color: hsl(197, 71%, 52%);   /* your sky-blue accent */
+  color: #2b2d42;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  z-index: 100;
+}
+
+.badge {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background-color: #b4472b;      /* your rust */
+  color: white;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 1rem;
+}
+
+.thanks-page {
+  position: relative;
+  min-height: 60vh;              /* 60% of the window height */
+}
+
+.thanks-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 420px;
+  padding: 2rem;
+  background-color: white;
+  border: 1px solid #e3d3ca;
+  text-align: center;
 }

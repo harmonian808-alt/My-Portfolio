@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
- <header>
+ <header id="top">
       <canvas id="logo" width="120" height="120">Bethlehem Hailu logo</canvas>
  <h1>Bethlehem Hailu</h1>
  <img src="images/profile.jpg" alt="Portrait of Bethlehem Hailu"
@@ -30,6 +30,8 @@
    <button type="button" 
     onclick="document.getElementById('hireDialog').close()">Close</button>
   </dialog>
+ </header>
+
  <nav>
  <a href="#about">About</a> 
  <a href="#skills">Skills</a> 
@@ -38,7 +40,7 @@
  <a href="#contact">Contact</a> 
  <a href="projects.html">All Projects</a>
 </nav>
- </header>
+
  <main>
  <section id="about">
     <h2>About Me</h2>
@@ -146,7 +148,7 @@ JavaScript.</p>
  </article>
 
  <article class="card" id="library">
- <h3>Library Management System</h3>
+ <h3>Library Management System <span class="badge">New</span></h3>
  <img src="images/project-library.png" alt="Screenshot of the library system"
  width="400" height="250">
  <p>A console program for borrowing and returning books.</p>
@@ -404,5 +406,6 @@ href="mailto:bethlehemhailu86@gmail.com" alt="Email">
   chartCtx.fillText("JS", 185, 145);
   chartCtx.fillText("C++", 255, 145);
  </script>
+ <a href="#top" class="back-to-top"> ↑ Top</a>
 </body>
 </html>
